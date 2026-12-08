@@ -25,9 +25,9 @@ Mở `index.html`, sửa khối `window.DECK_LINKS` ở đầu file:
 window.DECK_LINKS = {
   course:  'https://community.erx.vn/lms/program/demand-planning',
   trainer: 'https://community.erx.vn/trainers/thu-nguyen',
-  lab:     'https://erxdpfwebsite-production.up.railway.app/lab/buoi-7?lang=vi',     // slide 6
-  labDemo: 'https://erxdpfwebsite-production.up.railway.app/lab/demo-1212?lang=vi', // slide 7
-  labTet:  'https://erxdpfwebsite-production.up.railway.app/lab/buoi-5?lang=vi'     // slide 7
+  lab:     'https://demand.erx.vn/lab/buoi-7?lang=vi',     // slide 6
+  labDemo: 'https://demand.erx.vn/lab/demo-1212?lang=vi', // slide 7
+  labTet:  'https://demand.erx.vn/lab/buoi-5?lang=vi'     // slide 7
 };
 ```
 
