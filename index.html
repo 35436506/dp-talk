@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Science of Demand Planning · Giới thiệu khoá học · YEP ERX 12/12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/deck.css">
+<link rel="stylesheet" href="assets/player.css">
+<script>
+  // Đường link dùng trong slide. Muốn đổi link thì chỉ sửa ở đây.
+  window.DECK_LINKS = {
+    course:  'https://community.erx.vn/lms/program/demand-planning',
+    trainer: 'https://community.erx.vn/trainers/thu-nguyen',
+    lab:     'https://erxdpfwebsite-production.up.railway.app/lab/buoi-7?lang=vi',      // slide 6: Buổi 7 · Máy học vs thống kê
+    labDemo: 'https://erxdpfwebsite-production.up.railway.app/lab/demo-1212?lang=vi',  // slide 7: trang Demo 12/12 trong Lab
+    labTet:  'https://erxdpfwebsite-production.up.railway.app/lab/buoi-5?lang=vi'      // slide 7: Buổi 5 · Tết dịch tháng (nếu còn giờ)
+  };
+</script>
+</head>
+<body>
+<div id="viewport"><div id="stage">
+
+<section id="cover" class="dark" data-transition="fade">
+<div class="cover-top in">
+<img src="assets/erx-logo-white.png" alt="ERX">
+<p class="kicker">Year-end party · 12/12/2026 · Giới thiệu khoá học</p>
+</div>
+<div class="cover-grid">
+<div class="left">
+<h1 class="in2">Science of<br><span class="hl">Demand Planning</span></h1>
+<p class="lead in3">Từ số bán hàng lộn xộn đến một con số cả công ty dám quyết.</p>
+<div class="cover-meta in3">
+<p class="name">Thư Nguyễn</p>
+<p class="muted">Giảng viên ERX · Business Analyst, Laing O’Rourke UK</p>
+</div>
+</div>
+<div class="qrbox in3"><img src="assets/qr-course.svg" alt="QR trang khoá học"><p>Quét để mở<br>trang khoá học</p></div>
+</div>
+<aside>Khoảng 0:30. Dạ em chào anh chị. Em là Thư, giảng viên của ERX. Em xin anh chị khoảng mười phút để giới thiệu khoá học em đang phụ trách: Science of Demand Planning, tạm dịch là khoa học của việc dự báo nhu cầu. Anh chị nào đang cầm điện thoại thì quét thử mã này, trang khoá học sẽ mở ra. Lát nữa em cũng sẽ mở trang đó lên màn hình cho cả nhà cùng xem.</aside>
+</section>
+
+<section id="hook" class="dark">
+<p class="kicker in">Thử trong một phút</p>
+<h2 class="in2">Doanh số giảm 20%. Người mua bỏ đi, <span class="hl">hay nhà phân phối nhập ít lại?</span></h2>
+<div class="sim in3">
+<div class="ctl no-advance">
+<label>Nhà phân phối giữ tồn kho <b><span class="js-days">14</span> ngày</b></label>
+<input type="range" class="js-slider" min="4" max="20" step="1" value="14" aria-label="Số ngày tồn kho nhà phân phối">
+<div class="ticks"><span>4 ngày</span><span>14 ngày (hiện tại)</span><span>20 ngày</span></div>
+<p class="muted small">Người tiêu dùng vẫn mua đều 30.000 thùng mỗi tháng. Kéo thanh trượt để xem công ty bán vào được bao nhiêu.</p>
+</div>
+<div class="chart">
+<div class="col"><p class="v">30.000</p><div class="bar b-out" style="height:264px"></div><p class="lab">Người tiêu dùng mua<br>(sell-out)</p></div>
+<div class="col"><p class="v js-in">30.000</p><p class="d js-delta">±0%</p><div class="bar b-in js-bar" style="height:264px"></div><p class="lab">Công ty bán vào nhà phân phối<br>(sell-in)</p></div>
+</div>
+</div>
+<p class="formula-line fragment">Sell-in = sell-out + thay đổi tồn kho kênh. <b>Không ai bỏ đi cả</b>: nhà phân phối chỉ đang gọn kho.</p>
+<p class="foot"><span>Số liệu minh hoạ · Bài mở đầu Buổi 1</span><span>2</span></p>
+<aside>Khoảng 1:30. Em đố anh chị một câu. Tháng này doanh số công ty mình giảm 20%. Anh chị nghĩ chuyện gì đã xảy ra: người mua bỏ mình đi, hay nhà phân phối nhập ít lại? Ai nghĩ người mua bỏ đi, cho em xin cánh tay. (Chờ.) Còn ai nghĩ nhà phân phối nhập ít? (Chờ.) Mình thử ngay trên màn hình. Cột xám là người tiêu dùng: tháng nào cũng mua đều 30.000 thùng, không đổi. Nhà phân phối đang giữ 14 ngày hàng trong kho. Giờ họ muốn gọn kho, chỉ giữ 8 ngày thôi. (Kéo thanh trượt từ 14 xuống 8.) Anh chị thấy cột màu cam không, là số công ty mình bán vào, rơi xuống còn 24.000, giảm đúng 20%. Mà không có ai bỏ đi hết. (Bấm hiện dòng công thức.) Số bán vào bằng số bán ra cộng phần tồn kho kênh thay đổi. Nếu mình lấy con số 24.000 này đem đi dự báo, tháng sau mình cắt sản xuất, rồi đến lúc nhà phân phối nhập lại thì mình thiếu hàng. Câu chuyện này là bài mở đầu của Buổi 1.</aside>
+</section>
+
+<section id="why" class="mist">
+<p class="kicker in">Vì sao có khoá này</p>
+<h2 class="in">Dự báo sai hiếm khi vì thiếu công thức.</h2>
+<div class="pgrid in2">
+<div class="pcard" style="background:#FFFFFF"><p class="pn">1</p><div class="pt"><h3>Dữ liệu ghi số bán, không ghi nhu cầu</h3><p>Tháng hết hàng, tháng đẩy hàng cuối quý, mã đổi tên đều làm lệch lịch sử.</p></div></div>
+<div class="pcard" style="background:#FFFFFF"><p class="pn">2</p><div class="pt"><h3>Mỗi chuỗi số là tổng của nhiều lực</h3><p>Mức nền, xu hướng, mùa vụ, Tết âm lịch, khuyến mãi.</p></div></div>
+<div class="pcard" style="background:#FFFFFF"><p class="pn">3</p><div class="pt"><h3>Mọi dự báo đều sai</h3><p>Nghề Demand Planner là đo cái sai đó, đúng cấp và đúng độ trễ.</p></div></div>
+<div class="pcard" style="background:#FFFFFF"><p class="pn">4</p><div class="pt"><h3>Dự báo là con số, kế hoạch là quyết định bằng tiền</h3><p>Tồn kho an toàn, năng lực sản xuất, lãi gộp.</p></div></div>
+</div>
+<p class="foot"><span>Science of Demand Planning · ERX</span><span>3</span></p>
+<aside>Khoảng 1:00. Trong quá trình học môn Forecasting của chương trình Phân tích chuỗi cung ứng tại Anh và tìm hiểu thêm nhiều tài liệu, em để ý một điều: con số dự báo sai hiếm khi là vì người làm thiếu công thức. Nó sai vì bốn chuyện. Một, dữ liệu mình có là số bán, chứ không phải nhu cầu: tháng hết hàng thì số bán thấp, nhưng nhu cầu đâu có thấp. Hai, mỗi chuỗi số là tổng của nhiều lực cộng lại: mức nền, xu hướng, mùa vụ, Tết, khuyến mãi. Ba, mọi dự báo đều sai, nên việc của mình là đo cái sai đó cho đúng. Và bốn, dự báo chỉ là con số; kế hoạch mới là quyết định, mà quyết định thì phải nói bằng tiền. Khoá học này đi đúng bốn chuyện đó.</aside>
+</section>
+
+<section id="numbers">
+<p class="kicker in">Trong 10 buổi</p>
+<h2 class="in">Học trên một công ty mô phỏng, đủ lớn để giống việc thật.</h2>
+<div class="nums in2" style="grid-template-columns:repeat(3,1fr)">
+<div class="numcard"><p class="n">42</p><p class="l">chuỗi sản phẩm × kênh của Mekong Bloom Foods</p><p class="s">Mì gói, nước chấm, đồ uống, bánh kẹo, OEM · GT, MT, HoReCa</p></div>
+<div class="numcard"><p class="n">36</p><p class="l">tháng dữ liệu bán hàng</p><p class="s">Có Tết, khuyến mãi, hết hàng và mã đổi tên như ngoài đời</p></div>
+<div class="numcard"><p class="n">460</p><p class="l">dự báo được đo giá trị gia tăng (FVA)</p><p class="s">Xem mỗi lần chỉnh số làm dự báo tốt lên hay xấu đi</p></div>
+<div class="numcard"><p class="n">18</p><p class="l">công cụ tương tác trên Forecasting Lab</p><p class="s">Chạy trên trình duyệt, không cần cài đặt</p></div>
+<div class="numcard"><p class="n">20</p><p class="l">file bài tập Excel có lời giải</p><p class="s">Cộng 8 mẫu biểu dùng ngay ở công ty</p></div>
+<div class="numcard"><p class="n">10</p><p class="l">câu lệnh AI cho Demand Planner</p><p class="s">Mỗi buổi một câu, kèm cách kiểm chứng</p></div>
+</div>
+<p class="foot"><span>Mekong Bloom Foods (MBF) là công ty mô phỏng; dữ liệu do khoá học xây dựng</span><span>4</span></p>
+<aside>Khoảng 0:45. Cả khoá xoay quanh một công ty mô phỏng tên là Mekong Bloom Foods: mì gói, nước chấm, đồ uống, bánh kẹo, bán qua kênh truyền thống, siêu thị và nhà hàng. 42 chuỗi sản phẩm, 36 tháng dữ liệu, có đủ Tết, khuyến mãi, hết hàng, mã đổi tên, đúng như dữ liệu anh chị gặp ở công ty. Học viên có 20 file Excel có lời giải, 18 công cụ trên Forecasting Lab, và mỗi buổi một câu lệnh AI kèm cách kiểm tra lại kết quả.</aside>
+</section>
+
+<section id="route" class="mist">
+<p class="kicker in">Lộ trình</p>
+<h2 class="in">10 buổi, 4 chặng, một chu kỳ dự báo trọn vẹn.</h2>
+<div class="stages in2"><p>Chặng 1 · Nền tảng</p><p>Chặng 2 · Kỹ thuật cốt lõi</p><p>Chặng 3 · Quy trình</p><p>Chặng 4</p></div>
+<div class="grid10 in2">
+<div class="sess" style="background:#FFFFFF"><p class="n">01</p><p>Dự báo để làm gì & phân cấp</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">02</p><p>Làm sạch dữ liệu nhu cầu</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">03</p><p>Dự báo đầu tiên & đo sai số</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">04</p><p>San bằng mũ & cuốn chiếu</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">05</p><p>Mùa vụ & hiệu ứng Tết</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">06</p><p>Hồi quy, giá & khuyến mãi</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">07</p><p>Chọn mô hình · máy học vs thống kê</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">08</p><p>Demand Review & FVA</p></div>
+<div class="sess" style="background:#FFFFFF"><p class="n">09</p><p>Tồn kho an toàn & S&amp;OP</p></div>
+<div class="sess on"><p class="n">10</p><p>Mô phỏng họp S&amp;OP & bàn giao</p></div>
+</div>
+<p class="takeaway in3">Mỗi buổi 3 giờ: 40 phút kiến thức · 55 phút thực hành Excel và Lab · 35 phút tình huống công ty.</p>
+<p class="foot"><span>Online live cuối tuần · Khai giảng 03/2027</span><span>5</span></p>
+<aside>Khoảng 0:45. Lộ trình có 10 buổi, chia bốn chặng. Chặng 1 là nền tảng: dự báo để làm gì, làm sạch dữ liệu, đo sai số. Chặng 2 là kỹ thuật: san bằng mũ, mùa vụ và Tết, khuyến mãi, rồi chọn mô hình cho cả danh mục, có so máy học với thống kê. Chặng 3 là quy trình: họp Demand Review và đưa dự báo vào tồn kho, S&amp;OP. Buổi 10 là buổi tổng hợp: học viên trình bày kế hoạch trước một hội đồng, giống y một cuộc họp S&amp;OP thật. Mỗi buổi 3 tiếng, nhưng chỉ 40 phút là lý thuyết; phần còn lại là làm Excel, làm Lab và xử lý tình huống.</aside>
+</section>
+
+<section id="lab">
+<p class="kicker in">Điểm khác biệt</p>
+<h2 class="in">Máy học hay thống kê? <span class="hl">Học viên tự so trên Lab.</span></h2>
+<div class="demo in2">
+<div class="result" style="flex:1.2">
+<p class="tag">Sai số WMAPE trên 6 tháng chưa dùng để học · càng thấp càng tốt</p>
+<div class="bars">
+<div class="col"><p class="val">19,3%</p><div class="bar k" style="height:320px"></div></div>
+<div class="col"><p class="val">14,5%</p><div class="bar r" style="height:240px;background:var(--orange)"></div></div>
+<div class="col"><p class="val">12,3%</p><div class="bar g" style="height:204px"></div></div>
+</div>
+<div class="barlabels"><p>Seasonal Naive</p><p>ETS (thống kê)</p><p>LightGBM (máy học)</p></div>
+</div>
+<div class="steps">
+<p class="path">Buổi 7 · Forecasting Lab</p>
+<p>Máy học thắng <b>24/42</b> chuỗi. Nghĩa là còn 18 chuỗi thống kê vẫn tốt hơn.</p>
+<p>Khoá không dạy “AI luôn đúng”. Khoá dạy cách kiểm chứng: chấm mọi mô hình, kể cả máy học, trên dữ liệu ngoài mẫu.</p>
+<div class="btnrow js-lab-row" style="display:none"><a class="btn ghost js-lab" target="_blank" rel="noopener">Mở Buổi 7 trên Lab <span class="arr">↗</span></a></div>
+</div>
+</div>
+<p class="foot"><span>Kết quả trên dữ liệu mô phỏng MBF, 42 chuỗi · Forecasting Lab của khoá học</span><span>6</span></p>
+<aside>Khoảng 1:00. Năm nay đi đâu cũng nghe AI. Nên trong khoá, ở Buổi 7, học viên tự đặt máy học cạnh thống kê trên cùng dữ liệu và tự chấm. Trên 42 chuỗi của công ty mô phỏng, máy học LightGBM sai 12,3%, thống kê ETS sai 14,5%, còn cách đơn giản nhất là lặp lại năm ngoái thì sai 19,3%. Máy học tốt hơn thật, nhưng chỉ thắng 24 trên 42 chuỗi; 18 chuỗi còn lại thống kê vẫn tốt hơn. Nên điều em muốn học viên mang về không phải là AI luôn đúng, mà là biết cách kiểm chứng trước khi tin bất kỳ con số nào, dù con số đó đến từ AI hay từ phần mềm SAP.</aside>
+</section>
+
+<section id="labdemo" class="dark">
+<p class="kicker in">Forecasting Lab · anh chị thử cùng em</p>
+<h2 class="in2">Khuyến mãi giúp bán thêm 40%. <span class="hl">Công ty có lời không?</span></h2>
+<div class="vote in3"><div><p class="letter">A</p><p class="opt">Có lời</p></div><div><p class="letter">B</p><p class="opt">Hoà vốn</p></div><div><p class="letter">C</p><p class="opt">Lỗ</p></div></div>
+<div class="labplay in3">
+<div class="howto">
+<p class="tag">Cách chơi trên điện thoại</p>
+<div class="hstep"><p class="hn">1</p><p>Quét mã bên phải, Lab mở ở trang <b>Demo 12/12</b></p></div>
+<div class="hstep"><p class="hn">2</p><p>Chọn tab <b>② Bán thêm 40% có lời?</b>, kéo <b>Mức ưu đãi</b> và <b>Bán thêm</b></p></div>
+<div class="hstep"><p class="hn">3</p><p>Bật <b>Lật đáp án</b> để xem lãi gộp đi đâu</p></div>
+<div class="btnrow"><a class="btn solid js-labdemo" target="_blank" rel="noopener">Mở Lab · Demo 12/12 <span class="arr">↗</span></a><a class="btn ghost js-labtet" target="_blank" rel="noopener">Buổi 5 · Tết <span class="arr">↗</span></a></div>
+</div>
+<div class="qrbox"><img src="assets/qr-lab.svg" alt="QR Forecasting Lab"><p>Forecasting Lab<br>Demo 12/12</p></div>
+</div>
+<p class="foot"><span>Số liệu mặc định theo bánh snack K01 của công ty mô phỏng MBF · Buổi 6 của khoá</span><span>7</span></p>
+<aside>Khoảng 1:30. Giờ tới lượt anh chị thử. Em hỏi câu thứ hai: khuyến mãi giúp bán thêm 40%, công ty có lời không? Ai nghĩ có lời, giơ tay. Hoà vốn? Lỗ? (Chờ.) Anh chị nào có điện thoại thì quét mã này, mình cùng chơi trên Forecasting Lab. (Bấm “Mở Lab · Demo 12/12”. Trên Lab bấm tab ② “Bán thêm 40% có lời?”. Ở dòng “Khán giả đoán gì”, chọn phương án nhiều người giơ tay nhất.) Đây là bánh snack của công ty mô phỏng: bình thường bán 1.600 thùng một tuần, chạy khuyến mãi 5 tuần, ưu đãi 45% giá, và đúng là bán thêm được 40%, tức là thêm 3.200 thùng. Nhưng anh chị nhìn ô ở giữa: lãi gộp không tăng mà giảm khoảng 514 triệu. Còn ô bên phải: không có mức bán thêm nào đủ để hoà vốn. (Bật “Lật đáp án”.) Lý do nằm ở biểu đồ này: mức giảm giá áp lên cả 8.000 thùng mà bình thường mình vẫn bán được giá cũ, tháng sau bán sụt vì người mua đã trữ hàng, và mã khác cùng kệ bán chậm lại. Giờ em kéo mức ưu đãi xuống 20%. (Kéo “Mức ưu đãi” về 20.) Vẫn lỗ khoảng 122 triệu, nhưng đã có điểm hoà vốn: phải bán thêm 88%. Kéo tiếp xuống 10%. (Kéo về 10.) Lúc này mới lời khoảng 35 triệu. Đây là nội dung Buổi 6: tách từng phần của một đợt khuyến mãi, rồi mang con số đó vào phòng họp với Marketing. Anh chị cứ tự kéo thử trên điện thoại; tab ③ “Thiếu hàng: cắt của ai?” anh chị chơi tiếp sau buổi tiệc. (Alt+Tab quay về slide.)</aside>
+</section>
+
+<section id="outcomes" class="mist">
+<p class="kicker in">Học xong làm được gì</p>
+<h2 class="in">Sáu việc làm được ngay ở công ty, và một dự án để chứng minh.</h2>
+<div class="ogrid in2">
+<div class="ocard" style="background:#FFFFFF"><p class="on">Dữ liệu</p><h3>Tách nhu cầu thật khỏi số bán</h3><p>Có nhật ký điều chỉnh để ai cũng kiểm tra lại được.</p></div>
+<div class="ocard" style="background:#FFFFFF"><p class="on">Mô hình</p><h3>Chọn mô hình bằng bằng chứng</h3><p>Chấm trên dữ liệu ngoài mẫu, theo từng nhóm hàng.</p></div>
+<div class="ocard" style="background:#FFFFFF"><p class="on">Mùa vụ & khuyến mãi</p><h3>Phản biện bằng số</h3><p>“Tết sớm thì tháng 1 gấp đôi?” “Giảm 25% có lời không?”</p></div>
+<div class="ocard" style="background:#FFFFFF"><p class="on">Demand Review</p><h3>Chủ trì cuộc họp chốt số</h3><p>Đo giá trị của từng lần chỉnh số, chốt một con số đồng thuận.</p></div>
+<div class="ocard" style="background:#FFFFFF"><p class="on">Tồn kho</p><h3>Tồn kho an toàn từ sai số</h3><p>Chọn mức phục vụ bằng vốn tồn kho, bật cảnh báo sớm.</p></div>
+<div class="ocard" style="background:#E3F4E9"><p class="on">Dự án cuối khoá</p><h3>Bàn giao kế hoạch 12 tháng</h3><p>Cho 6 chuỗi của MBF, trình S&amp;OP một trang bằng tiền.</p></div>
+</div>
+<p class="foot"><span>Chứng nhận hoàn thành khi đạt tổng điểm từ 50 và dự ít nhất 8/10 buổi</span><span>8</span></p>
+<aside>Khoảng 0:45. Học xong, học viên làm được sáu việc. Tách được nhu cầu thật ra khỏi số bán. Chọn mô hình bằng bằng chứng chứ không bằng cảm giác. Cãi được với Marketing bằng số khi họ nói "Tết sớm thì tháng 1 gấp đôi" hay "giảm giá 25% chắc chắn lời". Chủ trì được cuộc họp chốt số. Tính được tồn kho an toàn từ sai số dự báo. Và quan trọng nhất là dự án cuối khoá: mỗi người nhận 6 chuỗi sản phẩm, làm trọn một chu kỳ, rồi bàn giao kế hoạch 12 tháng cho bộ phận sản xuất. Tám bài tập về nhà chính là tám mốc của dự án này, nên không ai phải dồn việc vào tuần cuối.</aside>
+</section>
+
+<section id="trainer">
+<p class="kicker in">Giảng viên</p>
+<h2 class="in">Thư Nguyễn</h2>
+<div class="trainer in2">
+<div class="facts">
+<div class="fact"><p class="k">Học vấn</p><p class="v">Thủ khoa Thạc sĩ Logistics &amp; Supply Chain Analytics, University of Southampton (Distinction), điểm cao nhất lớp Forecasting</p></div>
+<div class="fact"><p class="k">Hiện tại</p><p class="v">Business Analyst, bộ phận Procurement, Laing O’Rourke (Anh) · AI Champion khối Commercial</p></div>
+<div class="fact"><p class="k">Nghiên cứu</p><p class="v">Luận văn cùng Gousto: tối ưu phân bổ đơn hàng giữa các trung tâm fulfilment · CORMSIS Excellence &amp; Impact Award</p></div>
+<div class="fact"><p class="k">Kinh nghiệm</p><p class="v">6 năm mua hàng, quản lý nhà cung cấp và thương mại tại Anh và Việt Nam</p></div>
+</div>
+<div class="side">
+<div style="display:flex;flex-direction:column;gap:16px"><p class="quote">“Dự báo nào cũng sai. Người làm kế hoạch giỏi biết nó sai bao nhiêu, lệch về phía nào, và sai thì tốn bao nhiêu tiền.”</p>
+<p class="muted small" style="padding-left:30px">— Giáo sư môn Forecasting của em, University of Southampton</p></div>
+<div class="btnrow"><a class="btn ghost js-trainer" target="_blank" rel="noopener">Xem hồ sơ giảng viên <span class="arr">↗</span></a></div>
+</div>
+</div>
+<p class="foot"><span>community.erx.vn/trainers/thu-nguyen</span><span>9</span></p>
+<aside>Khoảng 0:45. Một chút về em. Em học thạc sĩ Logistics và Supply Chain Analytics ở University of Southampton, và môn em thích nhất, cũng là môn em được điểm cao nhất lớp, là Forecasting. Luận văn em làm cùng Gousto, một công ty giao bộ nguyên liệu nấu ăn ở Anh, về tối ưu phân bổ đơn hàng giữa các kho. Hiện em làm Business Analyst cho bộ phận mua hàng ở Laing O’Rourke, kiêm AI Champion của khối Commercial. Câu giáo sư của em hay nói là: dự báo nào cũng sai; người giỏi là người biết nó sai bao nhiêu, lệch về phía nào, và sai thì tốn bao nhiêu tiền.</aside>
+</section>
+
+<section id="offer" class="deep">
+<p class="kicker in">Founding Cohort · khoá đầu tiên</p>
+<h2 class="in">Giữ một trong <span style="color:#BFEBD0">20 chỗ đầu tiên</span>.</h2>
+<div class="offer in2">
+<div class="main">
+<div class="tiers">
+<div class="tier hot"><p class="t">Founding Cohort</p><p class="p">5.900.000đ</p><p class="s">20 chỗ đầu, đăng ký đến 31/01/2027</p></div>
+<div class="tier"><p class="t">Early Bird · nhóm từ 3 người</p><p class="p">6.900.000đ</p><p class="s">Đăng ký trước 28/02/2027</p></div>
+<div class="tier"><p class="t">Học thử Chặng 1</p><p class="p">2.490.000đ</p><p class="s">Buổi 1–3, trừ hết vào học phí nếu học tiếp</p></div>
+<div class="tier"><p class="t">Niêm yết từ khoá 2</p><p class="p">7.900.000đ</p><p class="s">10 buổi · 30 giờ · online cuối tuần</p></div>
+</div>
+<div class="btnrow"><a class="btn solid js-course" target="_blank" rel="noopener">Mở trang khoá học <span class="arr">↗</span></a><a class="btn ghost js-trainer" target="_blank" rel="noopener">Hồ sơ giảng viên <span class="arr">↗</span></a></div>
+</div>
+<div class="qrbox big"><img src="assets/qr-course.svg" alt="QR trang khoá học"><p>community.erx.vn<br>/lms/program/demand-planning</p></div>
+</div>
+<p class="foot"><span>Khai giảng 03/2027 · Hoàn 100% học phí nếu rút sau Buổi 1 · info@erx.vn</span><span>10</span></p>
+<aside>Khoảng 1:15, có mở trang web trực tiếp. Khoá khai giảng tháng 3 năm sau, học online cuối tuần, mỗi tuần một buổi. Khoá đầu tiên em gọi là Founding Cohort: 20 chỗ đầu tiên học phí 5 triệu 9, đăng ký đến hết tháng 1. Nếu anh chị muốn thử trước thì có gói học thử Chặng 1, ba buổi đầu, 2 triệu 490; học tiếp thì số tiền đó trừ hết vào học phí. Giờ em mở trang khoá học cho anh chị xem. (Bấm “Mở trang khoá học”. Lướt nhanh: Lộ trình 10 buổi, Học phí, rồi chỉ nút “Hỏi giảng viên”. Xong bấm Alt+Tab quay lại slide.) Anh chị cần tư vấn thì bấm nút Hỏi giảng viên ngay trên trang, ERX sẽ trả lời. Công ty nào muốn mở lớp riêng cho đội mình thì nhắn anh Ngọc sau buổi tiệc.</aside>
+</section>
+
+<section id="thanks" class="dark">
+<div class="cover-top in"><img src="assets/erx-logo-white.png" alt="ERX"><p class="kicker">Science of Demand Planning</p></div>
+<div class="cover-grid">
+<div class="left">
+<h1 class="in2">Cảm ơn<br><span class="hl">anh chị!</span></h1>
+<p class="lead in3">Hẹn gặp anh chị ở Buổi 1, tháng 3/2027.</p>
+<div class="btnrow in3"><a class="btn solid js-course" target="_blank" rel="noopener">Trang khoá học <span class="arr">↗</span></a><a class="btn ghost js-trainer" target="_blank" rel="noopener">Hồ sơ giảng viên <span class="arr">↗</span></a></div>
+<p class="url in3">Thư Nguyễn · info@erx.vn</p>
+</div>
+<div class="qrbox in3"><img src="assets/qr-course.svg" alt="QR trang khoá học"><p>Trang khoá học</p></div>
+<div class="qrbox in3"><img src="assets/qr-trainer.svg" alt="QR hồ sơ giảng viên"><p>Hồ sơ giảng viên</p></div>
+</div>
+<aside>Khoảng 0:30. Em cảm ơn anh chị đã nghe em nói. Mã bên trái là trang khoá học, mã bên phải là hồ sơ của em. Anh chị nào muốn hỏi thêm, trong buổi tiệc cứ tìm em nha. Chúc anh chị một năm mới thật nhiều sức khoẻ, và dự báo năm sau của công ty mình sai ít hơn năm nay! Em cảm ơn ạ.</aside>
+</section>
+
+</div></div>
+
+<div id="progress"></div>
+<div id="hint">→ / Space: tiếp · ← : lùi · F: toàn màn hình · P: màn hình người nói · N: ghi chú</div>
+<div id="notes"></div>
+
+<div id="presenter">
+<div><p class="p-label">Đang chiếu</p><div class="thumb" id="p-cur"><div class="inner"></div></div></div>
+<div class="p-side">
+<div><p class="p-label">Slide kế tiếp</p><div class="thumb" id="p-next"><div class="inner"></div><div id="p-end">Hết slide</div></div></div>
+<div class="p-clock"><b id="p-timer">0:00</b><span id="p-count"></span><span id="p-time"></span></div>
+<div class="p-btns"><button id="p-prev">← Lùi</button><button id="p-nextbtn">Tiếp →</button><button id="p-reset">Đếm lại giờ</button></div>
+</div>
+<div id="p-notes"></div>
+</div>
+
+<script>
+(function () {
+  var L = window.DECK_LINKS || {};
+  function setLinks(root) {
+    root.querySelectorAll('.js-course').forEach(function (a) { a.href = L.course; });
+    root.querySelectorAll('.js-trainer').forEach(function (a) { a.href = L.trainer; });
+    root.querySelectorAll('.js-lab').forEach(function (a) { a.href = L.lab || '#'; });
+    root.querySelectorAll('.js-labdemo').forEach(function (a) { a.href = L.labDemo; });
+    root.querySelectorAll('.js-labtet').forEach(function (a) { a.href = L.labTet; });
+    root.querySelectorAll('.js-lab-row').forEach(function (r) { r.style.display = L.lab ? 'flex' : 'none'; });
+  }
+  setLinks(document);
+
+  // Mô phỏng sell-in / sell-out ở slide 2 (chỉ gắn vào slide thật, không gắn vào bản sao ở màn hình người nói)
+  var hook = document.querySelector('#stage > #hook');
+  if (!hook) return;
+  var OUT = 30000, BASE = 14, FULL = 330;
+  var slider = hook.querySelector('.js-slider');
+  function upd() {
+    var d = +slider.value;
+    var sellIn = Math.round(OUT + (d - BASE) / 30 * OUT);
+    var pct = Math.round((sellIn - OUT) / OUT * 100);
+    hook.querySelector('.js-days').textContent = d;
+    hook.querySelector('.js-in').textContent = sellIn.toLocaleString('vi-VN');
+    var delta = hook.querySelector('.js-delta');
+    delta.textContent = (pct > 0 ? '+' : pct < 0 ? '−' : '±') + Math.abs(pct) + '%';
+    delta.style.color = pct < 0 ? '#F0A04B' : pct > 0 ? '#01AE42' : '#B9C2BC';
+    var bar = hook.querySelector('.js-bar');
+    bar.style.height = Math.round(FULL * sellIn / (OUT * 1.25)) + 'px';
+    bar.classList.toggle('down', pct < 0);
+    hook.querySelector('.b-out').style.height = Math.round(FULL * OUT / (OUT * 1.25)) + 'px';
+  }
+  slider.addEventListener('input', upd);
+  ['click', 'mousedown', 'touchstart', 'keydown'].forEach(function (ev) {
+    slider.addEventListener(ev, function (e) { e.stopPropagation(); });
+  });
+  upd();
+})();
+</script>
+<script src="assets/player.js"></script>
+</body>
+</html>

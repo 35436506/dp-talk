@@ -1,0 +1,13 @@
+{
+  "name": "dp-talk-deck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Slide trình chiếu: Giới thiệu khoá Science of Demand Planning · YEP ERX 12/12/2026",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
