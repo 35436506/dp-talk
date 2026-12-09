@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360"><defs><filter id="cr" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></defs><rect width="480" height="360" fill="#FFFFFF"/><line x1="0" y1="30" x2="480" y2="30" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="60" x2="480" y2="60" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="90" x2="480" y2="90" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="120" x2="480" y2="120" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="150" x2="480" y2="150" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="180" x2="480" y2="180" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="210" x2="480" y2="210" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="240" x2="480" y2="240" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="270" x2="480" y2="270" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="300" x2="480" y2="300" stroke="#D6E4F5" stroke-width="2"/><line x1="0" y1="330" x2="480" y2="330" stroke="#D6E4F5" stroke-width="2"/>
+<line x1="62" y1="0" x2="62" y2="360" stroke="#F3B6B6" stroke-width="2"/>
+<g filter="url(#cr)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M48 318 L48 40 M48 318 L462 318" stroke="#2B2B2B" stroke-width="6"/>
+<path d="M58 292 L100 286 L142 296 L184 282 L226 290 L268 278 L300 272 L332 236 L360 160 L384 70 L398 8" stroke="#E0462F" stroke-width="10"/>
+</g>
+<g transform="translate(404 34) rotate(20)">
+<path d="M0 -34 C14 -20 14 10 10 22 L-10 22 C-14 10 -14 -20 0 -34Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="4"/>
+<circle cx="0" cy="-6" r="6" fill="#4FA3E0" stroke="#2B2B2B" stroke-width="3"/>
+<path d="M-10 10 L-20 26 L-10 22Z M10 10 L20 26 L10 22Z" fill="#E0462F" stroke="#2B2B2B" stroke-width="3"/>
+<path d="M-7 24 Q0 50 7 24Z" fill="#F2A33A"/>
+</g>
+<polygon points="302.8,54.2 305.2,65.0 315.8,67.8 306.4,73.4 307.0,84.4 298.7,77.1 288.5,81.1 292.9,71.0 285.9,62.5 296.8,63.5" fill="#F2C14E"/><polygon points="446.0,99.6 444.9,107.8 451.7,112.5 443.6,114.0 441.3,121.9 437.3,114.7 429.0,114.9 434.7,108.9 432.0,101.1 439.4,104.6" fill="#F2C14E"/><polygon points="250.0,31.0 252.4,36.7 258.6,37.2 253.9,41.3 255.3,47.3 250.0,44.0 244.7,47.3 246.1,41.3 241.4,37.2 247.6,36.7" fill="#F2C14E"/>
+<text x="150" y="150" transform="rotate(-12 150 150)" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="800" font-style="italic" font-size="64" fill="#E0462F">x3!!!</text>
+<text x="300" y="346" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" font-size="22" fill="#2B2B2B" filter="url(#cr)">Tháng 12</text>
+</svg>

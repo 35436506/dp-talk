@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360"><defs><linearGradient id="rg" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#01AE42"/><stop offset=".3" stop-color="#F2C14E"/><stop offset=".55" stop-color="#F0703C"/><stop offset=".8" stop-color="#E0457B"/><stop offset="1" stop-color="#8A63F5"/></linearGradient>
+<radialGradient id="glow" cx=".75" cy=".55" r=".6"><stop offset="0" stop-color="#2E4A3A"/><stop offset="1" stop-color="#121A15"/></radialGradient></defs>
+<rect width="480" height="360" fill="url(#glow)"/>
+<path d="M250.8,215.3 L267.8,193.9 L284.8,186.5 L301.8,179.1 L318.8,171.7 L335.8,150.3 L352.8,112.9 L369.8,123.5 L386.8,142.1 L403.8,134.7 L420.8,127.3 L437.8,119.9 L454.8,112.5 L454.8,288.5 L437.8,282.9 L420.8,277.3 L403.8,271.7 L386.8,266.1 L369.8,234.5 L352.8,210.9 L335.8,235.3 L318.8,243.7 L301.8,238.1 L284.8,232.5 L267.8,226.9Z" fill="url(#rg)" opacity=".38"/>
+<path d="M250.8,215.3 L267.8,201.0 L284.8,196.7 L301.8,192.4 L318.8,188.1 L335.8,169.8 L352.8,135.5 L369.8,149.2 L386.8,170.9 L403.8,166.6 L420.8,162.3 L437.8,158.0 L454.8,153.7 L454.8,247.3 L437.8,244.8 L420.8,242.3 L403.8,239.8 L386.8,237.3 L369.8,208.8 L352.8,188.3 L335.8,215.8 L318.8,227.3 L301.8,224.8 L284.8,222.3 L267.8,219.8Z" fill="url(#rg)" opacity=".75"/>
+<path d="M30.0,246.0 L39.6,235.1 L49.2,234.2 L58.8,243.3 L68.4,218.4 L78.0,187.5 L87.6,214.6 L97.2,229.7 L106.8,228.8 L116.4,237.9 L126.0,227.0 L135.6,226.1 L145.2,235.2 L154.8,224.3 L164.4,223.4 L174.0,232.5 L183.6,207.6 L193.2,176.7 L202.8,203.8 L212.4,218.9 L222.0,218.0 L231.6,227.1 L241.2,216.2 L250.8,215.3" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+<path d="M250.8,215.3 L267.8,210.4 L284.8,209.5 L301.8,208.6 L318.8,207.7 L335.8,192.8 L352.8,161.9 L369.8,179.0 L386.8,204.1 L403.8,203.2 L420.8,202.3 L437.8,201.4 L454.8,200.5" fill="none" stroke="#FFF6C9" stroke-width="4" stroke-dasharray="9 7" stroke-linejoin="round"/>
+<line x1="250.8" y1="40" x2="250.8" y2="330" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="240.8" y="62" text-anchor="end" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="600" font-size="17" fill="#B9C2BC">quá khứ</text>
+<text x="260.8" y="62" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="600" font-size="17" fill="#B9C2BC">tương lai</text>
+<text x="352.8" y="100.9" text-anchor="middle" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="800" font-size="20" fill="#F2C14E">Tết</text>
+<text x="474" y="106.5" text-anchor="end" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">95%</text>
+<text x="474" y="157.7" text-anchor="end" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">80%</text>
+<path d="M410 78 Q410 92 424 92 Q410 92 410 106 Q410 92 396 92 Q410 92 410 78Z" fill="#FFF6C9"/><path d="M446 51 Q446 60 455 60 Q446 60 446 69 Q446 60 437 60 Q446 60 446 51Z" fill="#F2C14E"/><path d="M372 43 Q372 50 379 50 Q372 50 372 57 Q372 50 365 50 Q372 50 372 43Z" fill="#FFFFFF"/><path d="M452 290 Q452 300 462 300 Q452 300 452 310 Q452 300 442 300 Q452 300 452 290Z" fill="#E0457B"/>
+</svg>

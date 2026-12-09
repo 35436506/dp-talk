@@ -338,3 +338,22 @@ table.cmp td.k { font-weight: 700; color: var(--green-d); width: 300px; }
 .hstep b { color: #BFEBD0; }
 #labdemo .vote div { padding: 20px 28px; }
 #labdemo .qrbox { align-self: center; }
+
+/* --- YEP humour: gallery of "the future" + expectation vs reality --- */
+.gallery { display: flex; gap: 48px; justify-content: center; align-items: flex-start; }
+.art { width: 480px; display: flex; flex-direction: column; gap: 22px; align-items: stretch; }
+.frame { background: #FFFFFF; padding: 12px; border: 16px solid #7A5230; box-shadow: 0 18px 32px rgba(0,0,0,.18), inset 0 0 0 2px #5C3D22; }
+.frame img { display: block; width: 100%; aspect-ratio: 4 / 3; }
+.frame.gold { border-color: #C9A227; box-shadow: 0 0 0 4px #8C6D12, 0 22px 44px rgba(201,162,39,.38); }
+.plaque { background: var(--ink); color: #FFFFFF; border-radius: 12px; padding: 12px 18px; text-align: center; }
+.plaque b { display: block; font-size: 26px; line-height: 1.3; }
+.plaque span { display: block; font-size: 21px; line-height: 1.35; color: var(--on-dark-2); }
+.art.star .plaque { background: var(--green-d); }
+.punch { font-size: 34px; font-weight: 700; text-align: center; color: var(--ink); }
+.punch b { color: var(--green-d); }
+.xvr { display: flex; gap: 14px; background: #FFFFFF; border: 2px solid var(--line); border-radius: 20px; padding: 14px 18px; }
+.xvr > div { flex: 1; display: flex; align-items: center; gap: 10px; }
+.xvr img { width: 124px; height: 134px; flex: none; }
+.xvr p { font-size: 20px; line-height: 1.3; color: var(--ink-2); }
+.xvr p b { display: block; font-size: 28px; color: var(--ink); }
+.xvr .real b { color: var(--orange-d); }
