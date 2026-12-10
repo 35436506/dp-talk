@@ -357,3 +357,8 @@ table.cmp td.k { font-weight: 700; color: var(--green-d); width: 300px; }
 .xvr p { font-size: 20px; line-height: 1.3; color: var(--ink-2); }
 .xvr p b { display: block; font-size: 28px; color: var(--ink); }
 .xvr .real b { color: var(--orange-d); }
+
+/* Mã lớp vào Forecasting Lab (slide Demo 12/12) */
+.codechip { display: inline-block; padding: 2px 16px; border-radius: 12px; background: #FFFFFF; color: var(--ink); font-weight: 800; letter-spacing: .08em; }
+.qrbox .qrcode { margin-top: 4px; padding: 8px 18px; border-radius: 14px; background: var(--green); color: #FFFFFF; font-size: 24px; }
+.qrbox .qrcode b { font-size: 32px; letter-spacing: .1em; color: #FFFFFF; }
