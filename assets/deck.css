@@ -362,3 +362,19 @@ table.cmp td.k { font-weight: 700; color: var(--green-d); width: 300px; }
 .codechip { display: inline-block; padding: 2px 16px; border-radius: 12px; background: #FFFFFF; color: var(--ink); font-weight: 800; letter-spacing: .08em; }
 .qrbox .qrcode { margin-top: 4px; padding: 8px 18px; border-radius: 14px; background: var(--green); color: #FFFFFF; font-size: 24px; }
 .qrbox .qrcode b { font-size: 32px; letter-spacing: .1em; color: #FFFFFF; }
+
+/* Slide 10 · giảng viên: câu chuyện đam mê */
+#trainer .trainer { gap: 56px; }
+#trainer .trainer .side { width: 640px; justify-content: space-between; gap: 28px; }
+#trainer .fact { flex-direction: column; gap: 4px; padding: 14px 0; }
+#trainer .fact .k { width: auto; font-size: 20px; letter-spacing: .08em; text-transform: uppercase; }
+#trainer .fact .v { font-size: 26px; }
+.passion-line { font-size: 38px; font-weight: 700; line-height: 1.35; color: var(--ink); border-left: 6px solid var(--green); padding-left: 22px; }
+
+/* Slide 1 · tranh trước/sau MSc */
+.cover-meme { margin: 0; width: 900px; }
+.cover-meme img { width: 100%; display: block; }
+#cover h1 { font-size: 112px; }
+#cover .cover-grid .left { gap: 26px; }
+.cover-meme { width: 760px; }
+.passion-sub { font-size: 28px; color: var(--ink-2); padding-left: 28px; margin-top: 16px; }
